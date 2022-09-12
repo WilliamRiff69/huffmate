@@ -4,17 +4,18 @@
 // Thus, it does not import any other files
 
 // Constructor
-#define macro CONSTRUCTOR() {
-    // Construct the ERC20
-    CONSTRUCTOR_ERC20()
+// #define macro CONSTRUCTOR() {
+//     // Construct the ERC20
+//     CONSTRUCTOR_ERC20()
 
-    // Mint the sender a supply
-    caller   // [to]
-    0x100    // [value, to]
-    _MINT()  // []
-}
+//     // Mint the sender a supply
+//     caller   // [to]
+//     0x100    // [value, to]
+//     _MINT()  // []
+// }
 
 // Main Entrypoint
-#define macro MAIN() {
+#define macro MAIN() = {
+    0x00 calldataload 0xE0 shr    // [func sig]
     MAIN_ERC20()
 }
